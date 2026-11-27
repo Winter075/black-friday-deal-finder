@@ -1,6 +1,6 @@
 [
-  { "file": "1-cover.png", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "2-filters.png", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "3-detail.png", "path": "#/deal/beats-studio-pro", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "4-phone.png", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+  { "file": "1-cover.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-filters.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 }, "note": "Audio category and the search term 'head' applied" },
+  { "file": "3-detail.jpg", "path": "#/deal/beats-studio-pro", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 } }
 ]
